@@ -39,6 +39,8 @@ With a json web token everything is an algorithm to take a payload data like `{i
 - Body content Or
 - Cookie content in headers
 
+In this approach we have more security by applying some verification logic like expiration time or whenever a logic is called we verify if the user token is expired and exist.
+
 ### Reviewing differences : 
 
 ![05-04 - jwtcookie drawio](https://user-images.githubusercontent.com/11317119/214078099-fafbbdb0-6a78-492a-90c8-de91fd2c2215.png)
