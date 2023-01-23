@@ -29,4 +29,19 @@ The concept is the request is using auth service as a gateway to verify if the u
 This option is taking the designs above and reduce a one step check in the pattern, the individual service is making his own business logic and know how to authenticate the user or to verify if the user is authenticated
 ![04-13 - one drawio](https://user-images.githubusercontent.com/11317119/214060053-2a90b98a-5ab8-46e1-b0bc-99f16c39b40e.png)
 
+## JWT vs Cookies : Quick reminder 
+### Cookies 🍪 
+Imagine we have a client side sending a request to a server the client side receive a `Response` with headers attached containing the cookie content, the information sent is automatically stored in the client side so whenever a Request is sent to the server the client side will make sur to take the information of the cookie and send it back to the server as a cookie header
+
+### JWT 🔐 
+With a json web token everything is an algorithm to take a payload data like `{id:'12e',data:value}` and transform it to an encoded data, once we have the token, The client side send a request into different nature :  
+- Authorization headers Or
+- Body content Or
+- Cookie content in headers
+
+### Reviewing differences : 
+
+![05-04 - jwtcookie drawio](https://user-images.githubusercontent.com/11317119/214078099-fafbbdb0-6a78-492a-90c8-de91fd2c2215.png)
+
+
 
