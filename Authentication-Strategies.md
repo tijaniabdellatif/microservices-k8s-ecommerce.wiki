@@ -47,3 +47,6 @@ In this approach we have more security by applying some verification logic like 
 
 
 
+# Main idea : 
+
+In order to solve the problem of microservices authentication we will choose a design pattern and a way to make the services aware of the authentication pattern regardless of the service itself and the programming language choosen
